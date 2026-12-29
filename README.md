@@ -93,7 +93,7 @@ Bucket policies, console access, presigned URLs, and lifecycle rules can expose 
 - **Catalog metadata:** [STAC cookbook](https://github.com/ZQM-Computing/stac-cookbook) and [pgSTAC cookbook](https://github.com/ZQM-Computing/pgstac-cookbook) document catalog patterns; bucket/object linking remains a separate configuration concern.
 - **Documentation relationship:** [geospatial-cookbooks](https://github.com/ZQM-Computing/geospatial-cookbooks) is an index, not a runtime dependency.
 
-## More from this series
+### More from this series
 
 - [cog-cookbook](https://github.com/ZQM-Computing/cog-cookbook) — Cloud Optimized GeoTIFF creation, validation, TiTiler serving
 - [titiler-cookbook](https://github.com/ZQM-Computing/titiler-cookbook) — Dynamic map tiles, STAC endpoints, cloud-native raster serving
