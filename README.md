@@ -41,7 +41,7 @@ Platform engineers who need S3-compatible storage without a cloud account.
 
 All four patterns remain design-only; the repository's CI validates shell syntax, a lifecycle JSON fixture, and script contracts, but does not build or start MinIO. Pattern 01's source-build script clones and builds tag `RELEASE.2025-10-15T17-29-55Z` in a temporary directory and starts a scratch server on ports 9000/9001, but the Go toolchain and exact runtime output remain to be confirmed. Review [pattern 01](examples/01-source-build/README.md) before any isolated trial. Never point the smoke test at a production data directory or reuse production credentials. No runtime-validated quickstart is currently established.
 
-## Patterns
+## Examples / Patterns
 
 | # | Example | Status | What it demonstrates |
 |---|---------|--------|----------------------|
@@ -66,16 +66,6 @@ minio-cookbook/
 - Validate the pinned source build and health endpoint on an isolated host.
 - Verify `mc` command syntax and bucket policy behavior against the selected MinIO client version.
 - Confirm presigned download/upload round trips and lifecycle rule behavior against the target server before production use.
-
-## Contributing
-
-A contributing guide lands with the first pattern pass. Report security issues to <zqmcomputing@gmail.com> — please do not open a public issue for those.
-
-## More from this series
-
-- [cog-cookbook](https://github.com/ZQM-Computing/cog-cookbook) — Cloud Optimized GeoTIFF creation, validation, TiTiler serving
-- [titiler-cookbook](https://github.com/ZQM-Computing/titiler-cookbook) — Dynamic map tiles, STAC endpoints, cloud-native raster serving
-- [geoserver-cookbook](https://github.com/ZQM-Computing/geoserver-cookbook) — Publishing, styling, federation, and securing OGC services
 
 ## Validation
 
@@ -103,9 +93,19 @@ Bucket policies, console access, presigned URLs, and lifecycle rules can expose 
 - **Catalog metadata:** [STAC cookbook](https://github.com/ZQM-Computing/stac-cookbook) and [pgSTAC cookbook](https://github.com/ZQM-Computing/pgstac-cookbook) document catalog patterns; bucket/object linking remains a separate configuration concern.
 - **Documentation relationship:** [geospatial-cookbooks](https://github.com/ZQM-Computing/geospatial-cookbooks) is an index, not a runtime dependency.
 
+## More from this series
+
+- [cog-cookbook](https://github.com/ZQM-Computing/cog-cookbook) — Cloud Optimized GeoTIFF creation, validation, TiTiler serving
+- [titiler-cookbook](https://github.com/ZQM-Computing/titiler-cookbook) — Dynamic map tiles, STAC endpoints, cloud-native raster serving
+- [geoserver-cookbook](https://github.com/ZQM-Computing/geoserver-cookbook) — Publishing, styling, federation, and securing OGC services
+
 ## Maintenance
 
 Maintained independently by ZQM Computing. The documented fleet source tag is `RELEASE.2025-10-15T17-29-55Z`; the Go toolchain version remains unconfirmed. The workflow uses Python 3.14 for static/contract checks and does not establish server compatibility. Revalidate build provenance, client syntax, and server behavior before changing the pinned tag.
+
+## Contributing
+
+A contributing guide lands with the first pattern pass. Report security issues to <zqmcomputing@gmail.com> — please do not open a public issue for those.
 
 ## License
 
