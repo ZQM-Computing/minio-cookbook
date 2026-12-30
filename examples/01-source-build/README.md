@@ -8,7 +8,7 @@ removed on exit.
 
 ## Prerequisites
 
-- Go toolchain (version to confirm at validation — see below)
+- Go 1.24.8 toolchain (the upstream pinned tag declares `toolchain go1.24.8`)
 - Git
 - Bash (or PowerShell with the equivalent commands; the script below is Bash)
 
@@ -41,8 +41,7 @@ bash build.sh
 
 ## Versions note / to confirm at validation
 
-- The Go version the fleet used for the source build (the seed records the
-  tag and the 410 story, not the Go version).
+- The fleet's historical Go version is unknown; the upstream pinned tag establishes Go 1.24.8 as the required toolchain for a reproducible build.
 - Whether the built binary's `--version` output names the tag verbatim.
 - The fleet's binary size reference: Node-3/Node-4 builds are byte-identical
   at 151,329,792 bytes — a useful sanity check for a fresh build, not an
