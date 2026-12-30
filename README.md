@@ -29,6 +29,10 @@ A **MinIO cookbook** for S3-compatible object storage from a source build. Patte
 
 Platform engineers who need S3-compatible storage without a cloud account.
 
+## Installation
+
+See [docs/installation.md](docs/installation.md) for software setup, platform prerequisites, and verification boundaries.
+
 ## Prerequisites
 
 - MinIO source build (tag RELEASE.2025-10-15T17-29-55Z) or a release binary
