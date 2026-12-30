@@ -8,12 +8,13 @@ All four patterns remain runtime-pending. Pattern 01 proposes building MinIO fro
 
 - Go 1.24.8 toolchain for the pinned MinIO source tag `RELEASE.2025-10-15T17-29-55Z` (upstream go.mod declares `go 1.24.0` and `toolchain go1.24.8`; blob `a957085237fdcff2cebd3640703dfa237a146d7f`).
 - Git.
-- Bash or PowerShell.
+- Bash on Linux/macOS, or Bash supplied by WSL2/Git Bash on Windows; the checked-in script is not PowerShell-native.
+- `git`, `go` 1.24.8, `curl`, and standard Unix utilities including `mktemp`, `seq`, `sleep`, and `rm`.
 - An isolated disposable working directory.
 - Ports 9000 and 9001 available on loopback only.
 - A temporary data directory with no production objects.
 
-Obtain source only from the official [MinIO repository](https://github.com/minio/minio) and verify the exact tag. Install Go 1.24.8 from the official Go distribution channel and verify `go version`, `git --version`, and `curl --version`. Do not substitute a moving branch or latest tag.
+Obtain source only from the official [MinIO repository](https://github.com/minio/minio) and verify the exact tag. Install Go 1.24.8 from the official Go distribution channel and verify `go version`, `git --version`, and `curl --version`. On Windows, run the Bash script inside WSL2 or Git Bash with those tools available; native PowerShell execution is not supported by the current script. Do not substitute a moving branch or latest tag.
 
 ## Runtime security requirements
 
