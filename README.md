@@ -37,13 +37,13 @@ See [docs/installation.md](docs/installation.md) for software setup, platform pr
 
 - MinIO source build (tag RELEASE.2025-10-15T17-29-55Z) or a release binary
 - Go 1.24.8 toolchain for the pinned source tag
-- Bash or PowerShell
+- Bash on Linux/macOS or WSL2/Git Bash on Windows; the checked-in build script is not PowerShell-native
 
 ## Quickstart
 
 <badge color="warning">No runtime-validated quickstart</badge>
 
-All four patterns remain design-only; the repository's CI validates shell syntax, a lifecycle JSON fixture, and script contracts, but does not build or start MinIO. Pattern 01's source-build script clones and builds tag `RELEASE.2025-10-15T17-29-55Z` in a temporary directory and starts a scratch server on ports 9000/9001, the upstream go.mod requires Go 1.24.8, but build and runtime output remain unverified. Review [pattern 01](examples/01-source-build/README.md) before any isolated trial. Never point the smoke test at a production data directory or reuse production credentials. No runtime-validated quickstart is currently established.
+All four patterns remain design-only; the repository's CI validates shell syntax, a lifecycle JSON fixture, and script contracts, but does not build or start MinIO. Pattern 01's source-build script clones and builds tag `RELEASE.2025-10-15T17-29-55Z` in a temporary directory and starts a scratch server on loopback ports 9000/9001. The upstream tag's `go.mod` requires Go 1.24.8; the actual build and runtime output remain unverified. Review [pattern 01](examples/01-source-build/README.md) before any isolated trial. Never point the smoke test at a production data directory or reuse production credentials. No runtime-validated quickstart is currently established.
 
 ## Examples / Patterns
 
