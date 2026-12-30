@@ -10,7 +10,8 @@ removed on exit.
 
 - Go 1.24.8 toolchain (the upstream pinned tag declares `toolchain go1.24.8`)
 - Git
-- Bash (or PowerShell with the equivalent commands; the script below is Bash)
+- Bash on Linux/macOS or WSL2/Git Bash on Windows; the checked-in script is Bash, not PowerShell-native.
+- `git`, `curl`, and standard Unix utilities (`mktemp`, `seq`, `sleep`, `rm`).
 
 ## Files
 
