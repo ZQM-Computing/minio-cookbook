@@ -36,14 +36,14 @@ See [docs/installation.md](docs/installation.md) for software setup, platform pr
 ## Prerequisites
 
 - MinIO source build (tag RELEASE.2025-10-15T17-29-55Z) or a release binary
-- Go toolchain for the build pass
+- Go 1.24.8 toolchain for the pinned source tag
 - Bash or PowerShell
 
 ## Quickstart
 
 <badge color="warning">No runtime-validated quickstart</badge>
 
-All four patterns remain design-only; the repository's CI validates shell syntax, a lifecycle JSON fixture, and script contracts, but does not build or start MinIO. Pattern 01's source-build script clones and builds tag `RELEASE.2025-10-15T17-29-55Z` in a temporary directory and starts a scratch server on ports 9000/9001, but the Go toolchain and exact runtime output remain to be confirmed. Review [pattern 01](examples/01-source-build/README.md) before any isolated trial. Never point the smoke test at a production data directory or reuse production credentials. No runtime-validated quickstart is currently established.
+All four patterns remain design-only; the repository's CI validates shell syntax, a lifecycle JSON fixture, and script contracts, but does not build or start MinIO. Pattern 01's source-build script clones and builds tag `RELEASE.2025-10-15T17-29-55Z` in a temporary directory and starts a scratch server on ports 9000/9001, the upstream go.mod requires Go 1.24.8, but build and runtime output remain unverified. Review [pattern 01](examples/01-source-build/README.md) before any isolated trial. Never point the smoke test at a production data directory or reuse production credentials. No runtime-validated quickstart is currently established.
 
 ## Examples / Patterns
 
@@ -105,7 +105,7 @@ Bucket policies, console access, presigned URLs, and lifecycle rules can expose 
 
 ## Maintenance
 
-Maintained independently by ZQM Computing. The documented fleet source tag is `RELEASE.2025-10-15T17-29-55Z`; the Go toolchain version remains unconfirmed. The workflow uses Python 3.14 for static/contract checks and does not establish server compatibility. Revalidate build provenance, client syntax, and server behavior before changing the pinned tag.
+Maintained independently by ZQM Computing. The documented fleet source tag is `RELEASE.2025-10-15T17-29-55Z`; the upstream source tag requires Go 1.24.8; the fleet's historical build version remains unknown. The workflow uses Python 3.14 for static/contract checks and does not establish server compatibility. Revalidate build provenance, client syntax, and server behavior before changing the pinned tag.
 
 ## Contributing
 
